@@ -1,0 +1,20 @@
+# Python files and directories
+*.py[cod]
+__pycache__/
+
+# Jupyter Notebook output
+.ipynb_checkpoints
+
+# Virtual Environment
+venv/
+.venv/
+
+# Cache and data files (Crucial for the warning you received)
+cache/
+*.sqlite
+*.zip
+*.pkl
+
+# Operating System files
+.DS_Store
+Thumbs.db
