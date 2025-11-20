@@ -1,0 +1,7 @@
+raceId,driverId_str,constructorId_str,position,q1,q2,q3
+202301,max_verstappen,red_bull,1,1:31.295,1:30.503,1:29.708
+202301,perez,red_bull,2,1:31.479,1:30.746,1:29.846
+202301,leclerc,ferrari,3,1:31.577,1:30.984,1:30.000
+202302,perez,red_bull,1,1:28.999,1:28.532,1:28.265
+202302,leclerc,ferrari,2,1:29.134,1:28.678,1:28.420
+202302,alonso,aston_martin,3,1:29.234,1:28.754,1:28.730

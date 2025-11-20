@@ -1,0 +1,7 @@
+raceId,driverId_str,constructorId_str,grid,position,points,laps,status
+202301,max_verstappen,red_bull,1,1,25,57,Finished
+202301,perez,red_bull,2,2,18,57,Finished
+202301,alonso,aston_martin,5,3,15,57,Finished
+202302,perez,red_bull,1,1,25,50,Finished
+202302,max_verstappen,red_bull,15,2,18,50,Finished
+202302,alonso,aston_martin,3,3,15,50,Finished
